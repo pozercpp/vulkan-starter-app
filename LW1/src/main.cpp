@@ -19,6 +19,7 @@
 static void check(VkResult r) {
     if (r != VK_SUCCESS) throw std::runtime_error("Vulkan error: " + std::to_string(r));
 }
+
 struct Buffer { VkBuffer handle{}; VkDeviceMemory memory{}; void* mapped{}; };
 struct Depth { VkImage image{}; VkDeviceMemory memory{}; VkImageView view{}; };
 struct alignas(16) Uniform { glm::mat4 mvp; glm::vec4 tint; glm::vec4 options; };

@@ -2,6 +2,7 @@
 #include <array>
 #include <cstdint>
 #include <glm/glm.hpp>
+
 inline const std::array<glm::vec3, 6> vertices = {{
     {1,0,0}, {-1,0,0}, {0,1,0}, {0,-1,0}, {0,0,1}, {0,0,-1}
 }};
